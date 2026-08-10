@@ -1,0 +1,62 @@
+import { UiLanguage } from '../types';
+
+export const UI_TRANSLATIONS: Record<UiLanguage, Record<string, string>> = {
+  id: {
+    appName: 'Al-Fashih AI',
+    tagline: 'Kursus Bahasa Arab Interaktif Smart AI',
+    beranda: 'Beranda',
+    skills: 'Modul Skill',
+    tutorAi: 'Tutor AI',
+    translate: 'Penerjemah',
+    account: 'Lisensi & Akun',
+    welcome: 'Ahlan wa Sahlan',
+    vipActive: 'VIP Active',
+    licenseKey: 'Lisensi Key',
+    dayStreak: 'Hari',
+    readingModule: "Qira'ah (Reading)",
+    writingModule: 'Kitabah (Writing)',
+    speakingModule: 'Kalam (Speaking)',
+    conversationModule: 'Muhadatsah (Scenario)',
+    readingDesc: 'Teks Harakat, Kamus & Kuis Pemahaman',
+    writingDesc: 'Kanvas Tracing & Checker AI Nahwu',
+    speakingDesc: 'Evaluator Makhraj Suara Realtime AI',
+    conversationDesc: 'Roleplay Skenario Makkah, Souq & Cafe',
+    startChat: 'Mulai Chat',
+    liveTutorTitle: 'Percakapan Live Avatar Ustadz AI',
+    liveTutorSubtitle: 'Bicara langsung dengan Native Tutor Madinah/Kairo',
+    langNameId: '🇮🇩 Bahasa Indonesia',
+    langNameAr: '🇸🇦 العربية',
+    uiLanguageLabel: 'Bahasa Antarmuka (UI Language)',
+  },
+  ar: {
+    appName: 'الفصيح الذكي',
+    tagline: 'منصة تعلم اللغة العربية التفاعلية بالذكاء الاصطناعي',
+    beranda: 'الرئيسية',
+    skills: 'المهارات',
+    tutorAi: 'المعلم الذكي',
+    translate: 'المترجم',
+    account: 'الحساب والترخيص',
+    welcome: 'أهلاً وسهلاً',
+    vipActive: 'VIP مفعل',
+    licenseKey: 'مفتاح الترخيص',
+    dayStreak: 'أيام',
+    readingModule: 'القراءة',
+    writingModule: 'الكتابة',
+    speakingModule: 'المحادثة والنطق',
+    conversationModule: 'المحاكاة اليومية',
+    readingDesc: 'نصوص مشكولة، معجم واختبارات فهم',
+    writingDesc: 'رسم الحروف وتصحيح النحو بالذكاء الاصطناعي',
+    speakingDesc: 'تقييم مخارج الحروف بالصوت المباشر',
+    conversationDesc: 'حوارات تفاعلية في مكة والسوق والمقهى',
+    startChat: 'ابدأ المحادثة',
+    liveTutorTitle: 'المعلم الذكي المباشر',
+    liveTutorSubtitle: 'تحدث مباشرة مع معلم عربي ناطق بالأصل',
+    langNameId: '🇮🇩 Bahasa Indonesia',
+    langNameAr: '🇸🇦 العربية',
+    uiLanguageLabel: 'لغة الواجهة',
+  }
+};
+
+export function getTranslation(lang: UiLanguage, key: string, fallback?: string): string {
+  return UI_TRANSLATIONS[lang]?.[key] || fallback || UI_TRANSLATIONS['id'][key] || key;
+}

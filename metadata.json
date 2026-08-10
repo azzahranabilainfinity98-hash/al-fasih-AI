@@ -1,0 +1,6 @@
+{
+  "name": "Al-Fashih AI - Kursus Bahasa Arab Interaktif",
+  "description": "Aplikasi mobile & tablet interaktif belajar Bahasa Arab AI dengan fitur Reading, Writing, Speaking, Live Conversation Avatar, dan Lisensi VIP.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
